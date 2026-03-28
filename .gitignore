@@ -1,0 +1,26 @@
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local test artifacts
+test-output/
+tmp/
+
+# Secrets / sensitive files
+*.env
+.env*
+secrets/
+
+# shellcheck cache
+.shellcheckrc.local
