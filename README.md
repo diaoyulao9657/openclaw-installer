@@ -54,6 +54,10 @@ sudo bash install.sh
 
 ![Management Mode](assets/screenshot-management.png)
 
+## Telegram Bot Preview
+
+![Telegram Bot](assets/bot.png)
+
 ---
 
 ## 📦 What Gets Installed
